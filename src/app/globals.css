@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f7f8f6;
+  --foreground: #101614;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: "Geist", "Geist Fallback", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Geist Mono", "Geist Mono Fallback", ui-monospace, monospace;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background: #b9efe2;
+  color: #101614;
+}
+
+.metric-grid {
+  background-image:
+    linear-gradient(rgba(16, 22, 20, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(16, 22, 20, 0.06) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.noise-panel {
+  background:
+    radial-gradient(circle at 12% 18%, rgba(28, 132, 117, 0.14), transparent 30%),
+    radial-gradient(circle at 90% 8%, rgba(204, 148, 56, 0.18), transparent 26%),
+    linear-gradient(135deg, #ffffff 0%, #eef5f2 100%);
+}
